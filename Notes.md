@@ -1,5 +1,4 @@
-
-## Release Notes
+## Chromium Release Notes
 
 - Chrome 42 : `startRendering`, `BufferSourceNode`
   - http://blog.chromium.org/2015/03/chrome-42-beta-push-notifications_12.html
